@@ -1,0 +1,2 @@
+// Lead Prisma queries.
+
